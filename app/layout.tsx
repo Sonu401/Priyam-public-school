@@ -20,21 +20,21 @@ const openSans = Open_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Smarty School",
+  title: "Priyam Public School",
   description: "A modern educational website with courses, events, teachers, and admissions.",
-  applicationName: "Smarty School",
+  applicationName: "Priyam Public School",
   metadataBase: new URL("https://smart-school.v0.dev"),
   openGraph: {
-    title: "Smarty School",
+    title: "Priyam Public School",
     description: "Premium academic portal showcasing courses, events, teachers, and admissions.",
     url: "https://smart-school.v0.dev",
-    siteName: "Smarty School",
+    siteName: "Priyam Public School",
     images: [
       {
         url: "/open-graph-banner-for-school.jpg",
         width: 1200,
         height: 630,
-        alt: "Smarty School Open Graph banner",
+        alt: "Priyam Public School Open Graph banner",
       },
     ],
     type: "website",
@@ -43,7 +43,28 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
   },
   generator: "v0.app",
-  verification: {
-    google: "5ZI6tv2q22Sj71ATkwBB89tEbPXO3ilmJ4xJGRnhsXY",
-  },
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
+  return (
+    <html lang="en" className={`${poppins.variable} ${openSans.variable} antialiased`}>
+      <head>
+        {/* Google site verification meta tag */}
+        <meta
+          name="google-site-verification"
+          content="5ZI6tv2q22Sj71ATkwBB89tEbPXO3ilmJ4xJGRnhsXY"
+        />
+      </head>
+      <body className="font-serif bg-background text-foreground">
+        <Suspense fallback={null}>
+          {children}
+          <Analytics />
+        </Suspense>
+      </body>
+    </html>
+  )
 }
