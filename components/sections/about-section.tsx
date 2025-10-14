@@ -19,8 +19,13 @@ export function AboutSection() {
             About Our School
           </h2>
           <p className="mt-4 text-muted-foreground">
-            We are committed to delivering high-quality education with a focus on innovation, community, and real-world
-            skills. Our programs are designed to empower students to achieve their goals.
+            Priyam Public School, located in Tamkuhi Raj, Kushinagar (U.P.), is a leading educational institution dedicated to shaping young minds with knowledge, discipline, and creativity. The school is affiliated with the Central Board of Secondary Education (CBSE) and offers classes from Nursery to Class 8.
+
+Under the able leadership of Principal Mrs. Aarti Singh and Director Mr. Sunderlal Singh Patel, Priyam Public School provides a nurturing environment where every child is encouraged to explore, learn, and grow.
+
+Our team of experienced and dedicated teachers ensures quality education with a focus on both academic excellence and moral values. In addition to classroom learning, the school actively conducts co-curricular and extracurricular activities such as sports, quiz competitions, cultural events, and creative workshops, helping students develop confidence and teamwork skills.
+
+Priyam Public School stands proud as one of the best schools in Tamkuhi Raj, committed to delivering holistic education and preparing students for a bright future.
           </p>
           <div className="mt-6 flex gap-3">
             <Link

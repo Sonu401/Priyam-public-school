@@ -7,7 +7,7 @@ export default function TeachersPage() {
       <SiteNavbar />
       <main className="mx-auto max-w-7xl px-4 md:px-6 py-12">
         <h1 className="text-3xl md:text-4xl font-semibold">Teachers</h1>
-        <p className="mt-2 text-muted-foreground">Meet our faculty and mentors.</p>
+        <p className="mt-2 text-muted-foreground">Meet our Principal & Director and Teachers.</p>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {Array.from({ length: 12 }).map((_, i) => (

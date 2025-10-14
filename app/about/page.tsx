@@ -34,10 +34,10 @@ export default function AboutPage() {
           <h2 className="text-2xl font-semibold">History Timeline</h2>
           <ol className="mt-4 border-l pl-4 space-y-4">
             <li>
-              <span className="font-medium">2005:</span> School established.
+              <span className="font-medium">2015:</span> School established.
             </li>
             <li>
-              <span className="font-medium">2012:</span> Launched new campus.
+              <span className="font-medium">2017:</span> Launched new campus.
             </li>
             <li>
               <span className="font-medium">2020:</span> Digital learning expanded.

@@ -42,22 +42,8 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
-    generator: 'v0.app'
-}
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
-  return (
-    <html lang="en" className={`${poppins.variable} ${openSans.variable} antialiased`}>
-      <body className="font-serif bg-background text-foreground">
-        <Suspense fallback={null}>
-          {children}
-          <Analytics />
-        </Suspense>
-      </body>
-    </html>
-  )
+  generator: "v0.app",
+  verification: {
+    google: "5ZI6tv2q22Sj71ATkwBB89tEbPXO3ilmJ4xJGRnhsXY",
+  },
 }

@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useState } from "react"
@@ -17,7 +18,7 @@ const links = [
       { href: "/events", label: "Events" },
     ],
   },
-  { href: "/courses", label: "Courses" },
+  { href: "/courses", label: "Subjects" },
   { href: "/teachers", label: "Teachers" },
   { href: "/blog", label: "News" },
   { href: "/admission", label: "Admission" },
@@ -33,12 +34,21 @@ export function SiteNavbar() {
     <header className="sticky top-0 z-50 bg-background/90 backdrop-blur border-b">
       <nav className="mx-auto max-w-7xl px-4 md:px-6" aria-label="Primary">
         <div className="flex items-center justify-between py-3">
-          <Link href="/" className="flex items-center gap-3" aria-label="Smarty School home">
-            <div className="h-10 w-10 rounded-md bg-primary text-primary-foreground grid place-items-center font-sans font-bold">
-              SS
-            </div>
-            <span className="text-xl font-semibold tracking-tight">Smarty School</span>
+          {/* ✅ Logo + Name */}
+          <Link href="/" className="flex items-center gap-3" aria-label="Priyam Public School home">
+            {/* Replace logo.png with your actual logo file inside /public */}
+            <Image
+              src="/placeholder-logo.png"
+              alt="Priyam Public School Logo"
+              width={40}
+              height={40}
+              className="rounded-md object-contain"
+              priority
+            />
+            <span className="text-xl font-semibold tracking-tight">Priyam Public School</span>
           </Link>
+
+          {/* Mobile Menu Button */}
           <button
             className="md:hidden inline-flex items-center justify-center rounded-md border px-3 py-2"
             aria-label="Toggle menu"
@@ -46,6 +56,8 @@ export function SiteNavbar() {
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
+
+          {/* Desktop Links */}
           <ul className="hidden md:flex items-center gap-1">
             {links.map((l) =>
               l.children ? (
@@ -53,7 +65,7 @@ export function SiteNavbar() {
                   <button
                     className={cn(
                       "px-3 py-2 rounded-md hover:bg-secondary/80 inline-flex items-center gap-1",
-                      pathname === l.href && "text-primary",
+                      pathname === l.href && "text-primary"
                     )}
                     aria-haspopup="true"
                     aria-expanded={openDropdown === l.href}
@@ -63,6 +75,8 @@ export function SiteNavbar() {
                     <span>{l.label}</span>
                     <ChevronDown className="h-4 w-4" />
                   </button>
+
+                  {/* Dropdown Menu */}
                   {openDropdown === l.href && (
                     <div
                       className="absolute left-0 mt-2 w-56 rounded-md border bg-background shadow"
@@ -85,13 +99,18 @@ export function SiteNavbar() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className={cn("px-3 py-2 rounded-md hover:bg-secondary/80", pathname === l.href && "text-primary")}
+                    className={cn(
+                      "px-3 py-2 rounded-md hover:bg-secondary/80",
+                      pathname === l.href && "text-primary"
+                    )}
                   >
                     {l.label}
                   </Link>
                 </li>
-              ),
+              )
             )}
+
+            {/* Apply Now Button */}
             <li className="ml-2">
               <Link
                 href="/admission"
@@ -102,6 +121,8 @@ export function SiteNavbar() {
             </li>
           </ul>
         </div>
+
+        {/* Mobile Dropdown Menu */}
         {open && (
           <div className="md:hidden pb-4">
             <ul className="grid gap-1">
@@ -138,7 +159,7 @@ export function SiteNavbar() {
                       {l.label}
                     </Link>
                   </li>
-                ),
+                )
               )}
               <li className="pt-2">
                 <Link

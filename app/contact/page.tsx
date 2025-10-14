@@ -19,9 +19,9 @@ export default function ContactPage() {
               Address, phone, and email are listed below. Send us a message and we’ll respond soon.
             </p>
             <ul className="mt-4 space-y-2 text-sm">
-              <li>123 Academy St, Knowledge City</li>
-              <li>+1 (555) 123-4567</li>
-              <li>admissions@smartyschool.edu</li>
+              <li>Kathahri Bag Bihar bujurg,Tamkuhi raj, Kushinagar</li>
+              <li>+919792380270, +917007212883</li>
+              <li>contact@priyampublicschool.com</li>
             </ul>
             <div className="mt-6">
               <iframe

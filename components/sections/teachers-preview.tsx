@@ -2,10 +2,10 @@ import Image from "next/image"
 import Link from "next/link"
 
 const teachers = [
-  { name: "Dr. Alice Miller", subject: "Computer Science" },
-  { name: "Mr. Raj Kumar", subject: "Business" },
-  { name: "Ms. Lin Chen", subject: "Data Science" },
-  { name: "Ms. Sophia Davis", subject: "Design" },
+  { name: "Mr. Soshil singh", subject: "Computer Science" },
+  { name: "Nitesh", subject: "Maths" },
+  { name: "Ms Khushi", subject: "Science" },
+  { name: "Ms. Pooja", subject: "English" },
 ]
 
 export function TeachersPreview() {

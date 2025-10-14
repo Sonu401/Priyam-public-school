@@ -11,7 +11,7 @@ export default function CoursesPage() {
       <main className="mx-auto max-w-7xl px-4 md:px-6 py-12">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h1 className="text-3xl md:text-4xl font-semibold">Courses</h1>
+            <h1 className="text-3xl md:text-4xl font-semibold">Subjects</h1>
             <p className="mt-2 text-muted-foreground">Browse programs across categories.</p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -24,20 +24,30 @@ export default function CoursesPage() {
         </div>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {Array.from({ length: 9 }).map((_, i) => (
-            <article key={i} className="rounded-lg border bg-card p-5 hover:shadow-md transition">
-              <div className="h-36 rounded-md bg-muted" aria-hidden="true" />
-              <h2 className="mt-4 text-xl font-semibold">Course Title {i + 1}</h2>
-              <p className="text-sm text-muted-foreground">Duration: 8 months</p>
-              <p className="text-sm text-muted-foreground">Teacher: Dr. Jane Doe</p>
-              <div className="mt-4">
-                <Link className="text-primary font-medium" href="#">
-                  Learn more →
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
+  {Array.from({ length: 9 }).map((_, i) => (
+    <article
+      key={i}
+      className="rounded-lg border bg-card p-5 hover:shadow-md transition"
+    >
+      <img
+        src={"/teacher-portrait.jpg"}
+        alt={`Subject ${i + 1}`}
+        className="h-64 w-full object-cover rounded-md"
+      />
+
+      <h2 className="mt-4 text-xl font-semibold">Subject Name {i + 1}</h2>
+      <p className="text-sm text-muted-foreground">Duration: 9 months</p>
+      <p className="text-sm text-muted-foreground">Teacher: Mr. Sunderlal Singh</p>
+
+      <div className="mt-4">
+        <Link className="text-primary font-medium" href="#">
+          Learn more →
+        </Link>
+      </div>
+    </article>
+  ))}
+</div>
+
       </main>
       <SiteFooter />
     </>

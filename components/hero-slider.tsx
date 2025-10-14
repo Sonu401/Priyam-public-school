@@ -37,7 +37,7 @@ export function HeroSlider() {
       setIndex(next)
       const el = listRef.current
       const slide = el?.querySelectorAll("[data-slide]")?.[next] as HTMLElement | undefined
-      slide?.scrollIntoView({ behavior: "smooth", inline: "center" })
+     // slide?.scrollIntoView({ behavior: "smooth", inline: "center" })
     }, 5000)
     return () => clearInterval(id)
   }, [index])

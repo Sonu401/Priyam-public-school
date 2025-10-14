@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react"
 
 type Stat = { label: string; value: number; suffix?: string }
 const stats: Stat[] = [
-  { label: "Students", value: 1200 },
-  { label: "Teachers", value: 85 },
-  { label: "Courses", value: 140 },
-  { label: "Years of Experience", value: 20 },
+  { label: "Students", value: 600 },
+  { label: "Teachers", value: 15 },
+  { label: "Subjects", value: 10 },
+  { label: "Years of Experience", value: 10 },
 ]
 
 export function StatsCounters() {
